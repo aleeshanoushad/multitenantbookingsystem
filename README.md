@@ -73,11 +73,11 @@ The Laravel framework is open-sourced software licensed under the [MIT license](
 
 ## Project installation
 
-clone Repo
-Create databases in MySQL
-Configure Database in env file
-Run migrations
-add 2 tenants in tenants
-Run the laravel : php artisan serve
+- clone Repo.
+- Create databases in MySQL.
+- Configure Database in env file.
+- Run migrations.
+- add 2 tenants in tenants.
+- Run the laravel : php artisan serve.
 
 
