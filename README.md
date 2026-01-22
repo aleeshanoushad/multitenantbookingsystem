@@ -70,3 +70,14 @@ The Laravel framework is open-sourced software licensed under the [MIT license](
 - **Multi-database strategy**: The main `mysql` connection (see `config/database.php`) points to `main_db` and stores core data (`users`, `tenants`, `bookings`). A separate `analytics` connection points to `analytics_db` and is used exclusively by the `BookingAnalytics` model so that operational logs and analytics are isolated from transactional data.
 - **Tenant scoping**: Each booking belongs to a tenant via `tenant_id`. The API resolves the tenant from `tenant_slug` in the request body or the `X-Tenant` header and automatically scopes all booking queries to that tenant.
 - **Sanctum authentication**: The `User` model uses `HasApiTokens`, and all v1 booking and analytics routes are wrapped in `Route::middleware('auth:sanctum')->prefix('v1')` in `routes/api.php`. Clients should create a token (e.g. `$user->createToken('booking-api')->plainTextToken`) and send it as `Authorization: Bearer {token}` when calling the API.
+
+## Project installation
+
+clone Repo
+Create databases in MySQL
+Configure Database in env file
+Run migrations
+add 2 tenants in tenants
+Run the laravel : php artisan serve
+
+
